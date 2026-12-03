@@ -1,4 +1,4 @@
-
+# Addition function corrected
 def add(a, b):
     return a + b
 
